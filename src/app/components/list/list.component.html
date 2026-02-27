@@ -1,0 +1,14 @@
+<h2>Lista de Productos</h2>
+
+<div *ngFor="let product of products">
+
+  <p>
+    <strong>{{ product.name }}</strong> - ${{ product.price }}
+    <button (click)="deleteProduct(product.id)">Eliminado</button>
+  </p>
+
+</div>
+
+<p *ngIf="products.length === 0">
+  No hay productos registrados.
+</p>

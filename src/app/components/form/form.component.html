@@ -1,0 +1,17 @@
+<h2>Agregar Producto</h2>
+
+<div>
+  <input
+    type="text"
+    placeholder="Nombre del producto"
+    [(ngModel)]="name">
+</div>
+
+<div>
+  <input
+    type="number"
+    placeholder="Precio"
+    [(ngModel)]="price">
+</div>
+
+<button (click)="addProduct()">Agregar</button>
